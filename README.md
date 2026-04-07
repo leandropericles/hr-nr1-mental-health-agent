@@ -70,6 +70,7 @@ hr-nr1-mental-health-agent/
     ├── case_01_mapeamento_riscos.md
     ├── case_02_plano_acao.md
     └── case_03_relatorio_rh.md
+    └── case_04_roi_indicadores.md
 ```
 
 ---
